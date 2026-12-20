@@ -8,7 +8,7 @@ The best real-world Seedance 2.0 outputs people posted, picked by [EvalCases](ht
 **Released:** 2026-01-27  
 **On EvalCases:** https://www.evalcases.com/models/seedance-2-0
 
-## Comparisons (16)
+## Comparisons (17)
 
 Seedance 2.0 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -29,12 +29,15 @@ Seedance 2.0 side by side with other models. Each comparison also appears in the
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison"><img src="assets/thumbs/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison.jpg" width="200" alt="Giant Woman Eating a Hot Dog at a Rooftop Picnic: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/giant-woman-hot-dog-rooftop-picnic-seedance-lineup-comparison.md">Giant Woman Eating a Hot Dog at a Rooftop Picnic: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 185</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/azed-ai-seedance-2-6-facial-acting"><img src="assets/thumbs/azed-ai-seedance-2-6-facial-acting.jpg" width="200" alt="Rainy Street Monster Encounter Three-Way Comparison"></a><br><a href="comparisons/azed-ai-seedance-2-6-facial-acting.md">Rainy Street Monster Encounter Three-Way Comparison</a> · 👍 123</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiwithariel-seedance-2-0-vs-2-6-flash"><img src="assets/thumbs/aiwithariel-seedance-2-0-vs-2-6-flash.jpg" width="200" alt="Seedance 2.6 Flash vs Seedance 2.0 Chaotic Crowd Monster Battle"></a><br><a href="comparisons/aiwithariel-seedance-2-0-vs-2-6-flash.md">Seedance 2.6 Flash vs Seedance 2.0 Chaotic Crowd Monster Battle</a> · 👍 127</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/santa-christmas-gift-seedance-lineup-comparison"><img src="assets/thumbs/santa-christmas-gift-seedance-lineup-comparison.jpg" width="200" alt="Santa Claus with a Christmas Gift: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/santa-christmas-gift-seedance-lineup-comparison.md">Santa Claus with a Christmas Gift: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 56</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aridot-seedance-2-6-camera-motion"><img src="assets/thumbs/aridot-seedance-2-6-camera-motion.jpg" width="200" alt="Golden-Hour Archway Sprint Three-Way Lineup Comparison"></a><br><a href="comparisons/aridot-seedance-2-6-camera-motion.md">Golden-Hour Archway Sprint Three-Way Lineup Comparison</a> · 👍 92</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/santa-christmas-gift-seedance-lineup-comparison"><img src="assets/thumbs/santa-christmas-gift-seedance-lineup-comparison.jpg" width="200" alt="Santa Claus with a Christmas Gift: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/santa-christmas-gift-seedance-lineup-comparison.md">Santa Claus with a Christmas Gift: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 56</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lighthouse-storm-coast-seedance-lineup-comparison"><img src="assets/thumbs/lighthouse-storm-coast-seedance-lineup-comparison.jpg" width="200" alt="Lighthouse and Stormy Coast: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/lighthouse-storm-coast-seedance-lineup-comparison.md">Lighthouse and Stormy Coast: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 40</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pianist-and-snowy-figures-seedance-lineup-comparison"><img src="assets/thumbs/pianist-and-snowy-figures-seedance-lineup-comparison.jpg" width="200" alt="Pianist and Figures in the Snow: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/pianist-and-snowy-figures-seedance-lineup-comparison.md">Pianist and Figures in the Snow: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 37</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/retro-collage-desert-drive-seedance-lineup-comparison"><img src="assets/thumbs/retro-collage-desert-drive-seedance-lineup-comparison.jpg" width="200" alt="Retro Collage with a Desert Drive and Handshake: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/retro-collage-desert-drive-seedance-lineup-comparison.md">Retro Collage with a Desert Drive and Handshake: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 27</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/christmas-market-letter-seedance-lineup-comparison"><img src="assets/thumbs/christmas-market-letter-seedance-lineup-comparison.jpg" width="200" alt="Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0"></a><br><a href="comparisons/christmas-market-letter-seedance-lineup-comparison.md">Woman Reading a Letter at a Christmas Market: Seedance 2.6 vs 2.5 vs 2.0</a> · 👍 17</td>
 </tr>
 </table>

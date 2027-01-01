@@ -9,7 +9,7 @@ Top-and-bottom Dreamina comparison pitting Seedance 2.6 Flash against Seedance 2
 | Models | [Seedance 2.6 Flash](https://www.evalcases.com/models/seedance-2-6-flash) vs [Seedance 2.0](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AIwithAriel](https://x.com/AIwithAriel) |
-| Original post | 72k views · 179 likes · 63 reposts · 1 bookmarks · 3 replies (as of 2026-12-31) |
+| Original post | 72k views · 178 likes · 62 reposts · 2 bookmarks · 3 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
